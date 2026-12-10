@@ -33,22 +33,22 @@
      "targetPitch": -5
     },
     {
-     "pitch": -33,
-     "yaw": 169,
+     "pitch": -25,
+     "yaw": 170,
      "type": "scene",
-     "text": "חדר 1",
+     "text": "🚪 חדר 1",
      "sceneId": "107",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": 39,
      "targetPitch": -5
     },
     {
-     "pitch": -30,
+     "pitch": -22,
      "yaw": 12,
      "type": "scene",
-     "text": "חדר 2",
+     "text": "🚪 חדר 2",
      "sceneId": "094",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": -158,
      "targetPitch": -5
     }
@@ -83,22 +83,22 @@
      "targetPitch": -5
     },
     {
-     "pitch": -27,
+     "pitch": -23,
      "yaw": 78,
      "type": "scene",
-     "text": "שירותים וכביסה",
+     "text": "🚪 שירותים וכביסה",
      "sceneId": "100",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": 156,
      "targetPitch": -5
     },
     {
-     "pitch": -22,
+     "pitch": -20,
      "yaw": 104,
      "type": "scene",
-     "text": "חדר 1",
+     "text": "🚪 חדר 1",
      "sceneId": "107",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": 39,
      "targetPitch": -5
     }
@@ -142,9 +142,9 @@
      "pitch": -30,
      "yaw": -58,
      "type": "scene",
-     "text": "מקלחת חדר 1",
+     "text": "🚪 מקלחת חדר 1",
      "sceneId": "102",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": -163,
      "targetPitch": -5
     }
@@ -160,9 +160,9 @@
      "pitch": -30,
      "yaw": 98,
      "type": "scene",
-     "text": "שירותים וכביסה",
+     "text": "🚪 שירותים וכביסה",
      "sceneId": "100",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": 12,
      "targetPitch": -5
     },
@@ -180,9 +180,9 @@
      "pitch": -30,
      "yaw": 17,
      "type": "scene",
-     "text": "חדר 1",
+     "text": "🚪 חדר 1",
      "sceneId": "107",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": 122,
      "targetPitch": -5
     }
@@ -208,9 +208,9 @@
      "pitch": -30,
      "yaw": -168,
      "type": "scene",
-     "text": "מקלחת חדר 1",
+     "text": "🚪 מקלחת חדר 1",
      "sceneId": "102",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": -82,
      "targetPitch": -5
     }
@@ -236,9 +236,9 @@
      "pitch": -30,
      "yaw": -152,
      "type": "scene",
-     "text": "חדר 8",
+     "text": "🚪 חדר 8",
      "sceneId": "105",
-     "cssClass": "floor-hs",
+     "cssClass": "floor-hs door-hs",
      "targetYaw": -148,
      "targetPitch": -5
     },
@@ -435,7 +435,7 @@
      "text": "⬇ למטה: קומה תחתונה",
      "sceneId": "092",
      "cssClass": "floor-hs",
-     "targetYaw": -145,
+     "targetYaw": -144,
      "targetPitch": -5
     }
    ]
@@ -447,53 +447,53 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -25,
-     "yaw": 35,
+     "pitch": -32,
+     "yaw": 0,
+     "type": "scene",
+     "text": "⬆ המשך במסדרון",
+     "sceneId": "087",
+     "cssClass": "floor-hs",
+     "targetYaw": -72,
+     "targetPitch": -5
+    },
+    {
+     "pitch": -50,
+     "yaw": -128,
+     "type": "scene",
+     "text": "🚪 חדר 5",
+     "sceneId": "089",
+     "cssClass": "floor-hs door-hs",
+     "targetYaw": 128,
+     "targetPitch": -5
+    },
+    {
+     "pitch": -52,
+     "yaw": 93,
+     "type": "scene",
+     "text": "🚪 חדר 3",
+     "sceneId": "090",
+     "cssClass": "floor-hs door-hs",
+     "targetYaw": -149,
+     "targetPitch": -5
+    },
+    {
+     "pitch": -33,
+     "yaw": 163,
+     "type": "scene",
+     "text": "🚪 חדר 4",
+     "sceneId": "091",
+     "cssClass": "floor-hs door-hs",
+     "targetYaw": 44,
+     "targetPitch": -5
+    },
+    {
+     "pitch": -46,
+     "yaw": 36,
      "type": "scene",
      "text": "⬆ מדרגות למעלה",
      "sceneId": "093",
      "cssClass": "floor-hs",
      "targetYaw": -33,
-     "targetPitch": -5
-    },
-    {
-     "pitch": -30,
-     "yaw": -124,
-     "type": "scene",
-     "text": "חדר 5",
-     "sceneId": "089",
-     "cssClass": "floor-hs",
-     "targetYaw": 128,
-     "targetPitch": -5
-    },
-    {
-     "pitch": -30,
-     "yaw": 91,
-     "type": "scene",
-     "text": "חדר 3",
-     "sceneId": "090",
-     "cssClass": "floor-hs",
-     "targetYaw": -148,
-     "targetPitch": -5
-    },
-    {
-     "pitch": -30,
-     "yaw": 160,
-     "type": "scene",
-     "text": "חדר 4",
-     "sceneId": "091",
-     "cssClass": "floor-hs",
-     "targetYaw": 40,
-     "targetPitch": -5
-    },
-    {
-     "pitch": -30,
-     "yaw": 2,
-     "type": "scene",
-     "text": "מסדרון וחדר 7",
-     "sceneId": "087",
-     "cssClass": "floor-hs",
-     "targetYaw": -72,
      "targetPitch": -5
     }
    ]
@@ -508,15 +508,15 @@
      "pitch": -30,
      "yaw": 108,
      "type": "scene",
-     "text": "מסדרון תחתון",
+     "text": "⬇ חזרה לחדרים 3–5",
      "sceneId": "092",
      "cssClass": "floor-hs",
-     "targetYaw": -178,
+     "targetYaw": -180,
      "targetPitch": -5
     },
     {
-     "pitch": -35,
-     "yaw": 78,
+     "pitch": -50,
+     "yaw": 70,
      "type": "scene",
      "text": "⬆ מדרגות למעלה",
      "sceneId": "093",
@@ -525,33 +525,23 @@
      "targetPitch": -5
     },
     {
-     "pitch": -30,
-     "yaw": 172,
+     "pitch": -57,
+     "yaw": 178,
      "type": "scene",
-     "text": "מקלחת",
+     "text": "🚪 מקלחת",
      "sceneId": "088",
-     "cssClass": "floor-hs",
-     "targetYaw": 172,
+     "cssClass": "floor-hs door-hs",
+     "targetYaw": -170,
      "targetPitch": -5
     },
     {
-     "pitch": -30,
-     "yaw": 132,
+     "pitch": -35,
+     "yaw": -84,
      "type": "scene",
-     "text": "חדר 5",
-     "sceneId": "089",
+     "text": "⬆ המשך במסדרון",
+     "sceneId": "086",
      "cssClass": "floor-hs",
-     "targetYaw": 128,
-     "targetPitch": -5
-    },
-    {
-     "pitch": -30,
-     "yaw": -85,
-     "type": "scene",
-     "text": "חדר 6",
-     "sceneId": "085",
-     "cssClass": "floor-hs",
-     "targetYaw": -172,
+     "targetYaw": -14,
      "targetPitch": -5
     }
    ]
@@ -563,13 +553,13 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -38,
-     "yaw": -8,
+     "pitch": -40,
+     "yaw": 10,
      "type": "scene",
-     "text": "מסדרון וחדר 7",
+     "text": "⬇ יציאה למסדרון",
      "sceneId": "087",
      "cssClass": "floor-hs",
-     "targetYaw": -8,
+     "targetYaw": -2,
      "targetPitch": -5
     }
    ]
@@ -581,20 +571,20 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -30,
-     "yaw": 8,
+     "pitch": -44,
+     "yaw": 11,
      "type": "scene",
-     "text": "מסדרון וחדר 7",
-     "sceneId": "087",
+     "text": "⬇ יציאה למסדרון",
+     "sceneId": "086",
      "cssClass": "floor-hs",
-     "targetYaw": 95,
+     "targetYaw": 175,
      "targetPitch": -5
     },
     {
      "pitch": 5,
      "yaw": -160,
      "type": "scene",
-     "text": "מעבר מקורה (דרך החלון)",
+     "text": "⬅ למרפסת האנגלית",
      "sceneId": "084",
      "cssClass": "win-hs",
      "targetYaw": -100,
@@ -609,13 +599,13 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -30,
+     "pitch": -38,
      "yaw": -52,
      "type": "scene",
-     "text": "מסדרון תחתון",
+     "text": "⬇ יציאה למסדרון",
      "sceneId": "092",
      "cssClass": "floor-hs",
-     "targetYaw": 56,
+     "targetYaw": 52,
      "targetPitch": -5
     }
    ]
@@ -627,14 +617,22 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -30,
-     "yaw": 32,
+     "pitch": -33,
+     "yaw": 31,
      "type": "scene",
-     "text": "מסדרון תחתון",
+     "text": "⬇ יציאה למסדרון",
      "sceneId": "092",
      "cssClass": "floor-hs",
-     "targetYaw": -89,
+     "targetYaw": -87,
      "targetPitch": -5
+    },
+    {
+     "pitch": 4,
+     "yaw": 172,
+     "type": "scene",
+     "text": "⬅ למרפסת האנגלית",
+     "sceneId": "084",
+     "cssClass": "win-hs"
     }
    ]
   },
@@ -645,19 +643,19 @@
    "hfov": 100,
    "hotSpots": [
     {
-     "pitch": -30,
-     "yaw": -140,
+     "pitch": -36,
+     "yaw": -136,
      "type": "scene",
-     "text": "מסדרון תחתון",
+     "text": "⬇ יציאה למסדרון",
      "sceneId": "092",
      "cssClass": "floor-hs",
-     "targetYaw": -20,
+     "targetYaw": -17,
      "targetPitch": -5
     }
    ]
   },
   "084": {
-   "title": "מעבר מקורה",
+   "title": "מרפסת אנגלית",
    "type": "equirectangular",
    "panorama": "panos/084.jpg",
    "hfov": 100,
@@ -666,10 +664,38 @@
      "pitch": 3,
      "yaw": 80,
      "type": "scene",
-     "text": "חדר 6 (דרך החלון)",
+     "text": "⬅ חזרה לחדר 6",
      "sceneId": "085",
      "cssClass": "win-hs",
      "targetYaw": 20,
+     "targetPitch": -5
+    }
+   ]
+  },
+  "086": {
+   "title": "קצה המסדרון",
+   "type": "equirectangular",
+   "panorama": "panos/086.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -35,
+     "yaw": 166,
+     "type": "scene",
+     "text": "⬇ חזרה במסדרון",
+     "sceneId": "087",
+     "cssClass": "floor-hs",
+     "targetYaw": 96,
+     "targetPitch": -5
+    },
+    {
+     "pitch": -35,
+     "yaw": 17,
+     "type": "scene",
+     "text": "🚪 חדר 6",
+     "sceneId": "085",
+     "cssClass": "floor-hs door-hs",
+     "targetYaw": -169,
      "targetPitch": -5
     }
    ]
