@@ -1,0 +1,612 @@
+{
+ "default": {
+  "firstScene": "096",
+  "sceneFadeDuration": 800,
+  "autoLoad": true,
+  "compass": false
+ },
+ "scenes": {
+  "096": {
+   "title": "סלון (כניסה ראשית)",
+   "type": "equirectangular",
+   "panorama": "panos/096.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -150,
+     "type": "scene",
+     "text": "← פינת אוכל",
+     "sceneId": "108",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -110,
+     "type": "scene",
+     "text": "← מטבח",
+     "sceneId": "097",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 70,
+     "type": "scene",
+     "text": "← חדר מדרגות",
+     "sceneId": "093",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 128,
+     "type": "scene",
+     "text": "← חדר 1 (החדר הגדול)",
+     "sceneId": "107",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 12,
+     "type": "scene",
+     "text": "← חדר 2",
+     "sceneId": "094",
+     "cssClass": "floor-hs"
+    }
+   ],
+   "yaw": -9,
+   "pitch": 0
+  },
+  "097": {
+   "title": "מטבח",
+   "type": "equirectangular",
+   "panorama": "panos/097.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -150,
+     "type": "scene",
+     "text": "← פינת אוכל",
+     "sceneId": "108",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 172,
+     "type": "scene",
+     "text": "← סלון (כניסה ראשית)",
+     "sceneId": "096",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "108": {
+   "title": "פינת אוכל",
+   "type": "equirectangular",
+   "panorama": "panos/108.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -55,
+     "type": "scene",
+     "text": "← חצר קדמית",
+     "sceneId": "098",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 78,
+     "type": "scene",
+     "text": "← שירותים עם מכונת כביסה",
+     "sceneId": "100",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -165,
+     "type": "scene",
+     "text": "← מטבח",
+     "sceneId": "097",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 5,
+     "type": "scene",
+     "text": "← סלון (כניסה ראשית)",
+     "sceneId": "096",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 17,
+     "type": "scene",
+     "text": "← חדר 1 (החדר הגדול)",
+     "sceneId": "107",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "094": {
+   "title": "חדר 2",
+   "type": "equirectangular",
+   "panorama": "panos/094.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 22,
+     "type": "scene",
+     "text": "← סלון (כניסה ראשית)",
+     "sceneId": "096",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "107": {
+   "title": "חדר 1 (החדר הגדול)",
+   "type": "equirectangular",
+   "panorama": "panos/107.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -150,
+     "type": "scene",
+     "text": "← פינת אוכל",
+     "sceneId": "108",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -65,
+     "type": "scene",
+     "text": "← שירותים ומקלחת של חדר 1",
+     "sceneId": "102",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "102": {
+   "title": "שירותים ומקלחת של חדר 1",
+   "type": "equirectangular",
+   "panorama": "panos/102.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 98,
+     "type": "scene",
+     "text": "← שירותים עם מכונת כביסה",
+     "sceneId": "100",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -112,
+     "type": "scene",
+     "text": "← מרפסת אחורית",
+     "sceneId": "103",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 12,
+     "type": "scene",
+     "text": "← חדר 1 (החדר הגדול)",
+     "sceneId": "107",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "100": {
+   "title": "שירותים עם מכונת כביסה",
+   "type": "equirectangular",
+   "panorama": "panos/100.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -22,
+     "type": "scene",
+     "text": "← פינת אוכל",
+     "sceneId": "108",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -170,
+     "type": "scene",
+     "text": "← שירותים ומקלחת של חדר 1",
+     "sceneId": "102",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "103": {
+   "title": "מרפסת אחורית",
+   "type": "equirectangular",
+   "panorama": "panos/103.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 108,
+     "type": "scene",
+     "text": "← שירותים ומקלחת של חדר 1",
+     "sceneId": "102",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -150,
+     "type": "scene",
+     "text": "← גינה עם ערסל",
+     "sceneId": "104",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "104": {
+   "title": "גינה עם ערסל",
+   "type": "equirectangular",
+   "panorama": "panos/104.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -28,
+     "type": "scene",
+     "text": "← מרפסת אחורית",
+     "sceneId": "103",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -165,
+     "type": "scene",
+     "text": "← חצר אחורית",
+     "sceneId": "109",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "109": {
+   "title": "חצר אחורית",
+   "type": "equirectangular",
+   "panorama": "panos/109.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 55,
+     "type": "scene",
+     "text": "← גינה עם ערסל",
+     "sceneId": "104",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -165,
+     "type": "scene",
+     "text": "← חצר צדדית",
+     "sceneId": "110",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -140,
+     "type": "scene",
+     "text": "← חדר 8 – יחידה בחצר",
+     "sceneId": "105",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "105": {
+   "title": "חדר 8 – יחידה בחצר",
+   "type": "equirectangular",
+   "panorama": "panos/105.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 36,
+     "type": "scene",
+     "text": "← חצר אחורית",
+     "sceneId": "109",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "110": {
+   "title": "חצר צדדית",
+   "type": "equirectangular",
+   "panorama": "panos/110.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 0,
+     "type": "scene",
+     "text": "← חצר אחורית",
+     "sceneId": "109",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 165,
+     "type": "scene",
+     "text": "← פטיו עם ג'קוזי",
+     "sceneId": "099",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "098": {
+   "title": "חצר קדמית",
+   "type": "equirectangular",
+   "panorama": "panos/098.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 95,
+     "type": "scene",
+     "text": "← פינת אוכל",
+     "sceneId": "108",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 5,
+     "type": "scene",
+     "text": "← פטיו עם ג'קוזי",
+     "sceneId": "099",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "099": {
+   "title": "פטיו עם ג'קוזי",
+   "type": "equirectangular",
+   "panorama": "panos/099.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 148,
+     "type": "scene",
+     "text": "← חצר קדמית",
+     "sceneId": "098",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "093": {
+   "title": "חדר מדרגות",
+   "type": "equirectangular",
+   "panorama": "panos/093.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -50,
+     "type": "scene",
+     "text": "← סלון (כניסה ראשית)",
+     "sceneId": "096",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -130,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "092": {
+   "title": "מסדרון קומה תחתונה",
+   "type": "equirectangular",
+   "panorama": "panos/092.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 37,
+     "type": "scene",
+     "text": "← חדר מדרגות",
+     "sceneId": "093",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -124,
+     "type": "scene",
+     "text": "← חדר 5",
+     "sceneId": "089",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 91,
+     "type": "scene",
+     "text": "← חדר 3",
+     "sceneId": "090",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 162,
+     "type": "scene",
+     "text": "← חדר 4",
+     "sceneId": "091",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": -178,
+     "type": "scene",
+     "text": "← מסדרון וחדר 7 (נישת שינה)",
+     "sceneId": "087",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 0,
+     "type": "scene",
+     "text": "← חדר 6",
+     "sceneId": "085",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "087": {
+   "title": "מסדרון וחדר 7 (נישת שינה)",
+   "type": "equirectangular",
+   "panorama": "panos/087.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 112,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 82,
+     "type": "scene",
+     "text": "← חדר מדרגות",
+     "sceneId": "093",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 172,
+     "type": "scene",
+     "text": "← שירותים ומקלחת משותפים",
+     "sceneId": "088",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": -30,
+     "yaw": 130,
+     "type": "scene",
+     "text": "← חדר 5",
+     "sceneId": "089",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "088": {
+   "title": "שירותים ומקלחת משותפים",
+   "type": "equirectangular",
+   "panorama": "panos/088.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 0,
+     "type": "scene",
+     "text": "← מסדרון וחדר 7 (נישת שינה)",
+     "sceneId": "087",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "085": {
+   "title": "חדר 6",
+   "type": "equirectangular",
+   "panorama": "panos/085.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 10,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    },
+    {
+     "pitch": 5,
+     "yaw": -160,
+     "type": "scene",
+     "text": "← מעבר מקורה (דרך החלון)",
+     "sceneId": "084",
+     "cssClass": "win-hs"
+    }
+   ]
+  },
+  "089": {
+   "title": "חדר 5",
+   "type": "equirectangular",
+   "panorama": "panos/089.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -52,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "090": {
+   "title": "חדר 3",
+   "type": "equirectangular",
+   "panorama": "panos/090.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": 32,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "091": {
+   "title": "חדר 4",
+   "type": "equirectangular",
+   "panorama": "panos/091.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": -30,
+     "yaw": -142,
+     "type": "scene",
+     "text": "← מסדרון קומה תחתונה",
+     "sceneId": "092",
+     "cssClass": "floor-hs"
+    }
+   ]
+  },
+  "084": {
+   "title": "מעבר מקורה",
+   "type": "equirectangular",
+   "panorama": "panos/084.jpg",
+   "hfov": 100,
+   "hotSpots": [
+    {
+     "pitch": 3,
+     "yaw": 80,
+     "type": "scene",
+     "text": "← חדר 6 (דרך החלון)",
+     "sceneId": "085",
+     "cssClass": "win-hs"
+    }
+   ]
+  }
+ }
+}
