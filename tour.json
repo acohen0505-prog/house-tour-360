@@ -8,8 +8,7 @@
  "scenes": {
   "096": {
    "title": "סלון",
-   "type": "equirectangular",
-   "panorama": "panos/096.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -54,12 +53,23 @@
     }
    ],
    "yaw": -9,
-   "pitch": 0
+   "pitch": 0,
+   "multiRes": {
+    "basePath": "tiles/096",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/096.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "108": {
    "title": "מטבח ופינת אוכל",
-   "type": "equirectangular",
-   "panorama": "panos/108.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -102,12 +112,23 @@
      "targetYaw": 39,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/108",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/108.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "094": {
    "title": "חדר 2",
-   "type": "equirectangular",
-   "panorama": "panos/094.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -120,12 +141,23 @@
      "targetYaw": -168,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/094",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/094.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "107": {
    "title": "חדר 1 (החדר הגדול)",
-   "type": "equirectangular",
-   "panorama": "panos/107.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -148,12 +180,23 @@
      "targetYaw": -163,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/107",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/107.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "102": {
    "title": "שירותים ומקלחת של חדר 1",
-   "type": "equirectangular",
-   "panorama": "panos/102.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -186,12 +229,23 @@
      "targetYaw": 122,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/102",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/102.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "100": {
    "title": "שירותים עם מכונת כביסה",
-   "type": "equirectangular",
-   "panorama": "panos/100.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -214,12 +268,23 @@
      "targetYaw": -82,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/100",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/100.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "103": {
    "title": "מרפסת אחורית",
-   "type": "equirectangular",
-   "panorama": "panos/103.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -252,12 +317,23 @@
      "targetYaw": 142,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/103",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/103.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "104": {
    "title": "גינה אחורית",
-   "type": "equirectangular",
-   "panorama": "panos/104.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -280,12 +356,23 @@
      "targetYaw": -14,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/104",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/104.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "109": {
    "title": "חצר עם דשא",
-   "type": "equirectangular",
-   "panorama": "panos/109.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -308,12 +395,23 @@
      "targetYaw": 8,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/109",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/109.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "105": {
    "title": "חדר 8 – יחידה בחצר",
-   "type": "equirectangular",
-   "panorama": "panos/105.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -326,12 +424,23 @@
      "targetYaw": 28,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/105",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/105.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "110": {
    "title": "חצר צדדית",
-   "type": "equirectangular",
-   "panorama": "panos/110.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -354,12 +463,23 @@
      "targetYaw": 10,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/110",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/110.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "098": {
    "title": "חצר קדמית",
-   "type": "equirectangular",
-   "panorama": "panos/098.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -392,12 +512,23 @@
      "targetYaw": -130,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/098",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/098.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "099": {
    "title": "פטיו עם ג'קוזי",
-   "type": "equirectangular",
-   "panorama": "panos/099.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -410,12 +541,23 @@
      "targetYaw": 157,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/099",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/099.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "093": {
    "title": "חדר מדרגות",
-   "type": "equirectangular",
-   "panorama": "panos/093.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -438,12 +580,23 @@
      "targetYaw": -144,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/093",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/093.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "092": {
    "title": "מסדרון קומה תחתונה",
-   "type": "equirectangular",
-   "panorama": "panos/092.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -496,12 +649,23 @@
      "targetYaw": -33,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/092",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/092.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "087": {
    "title": "מסדרון וחדר 7 (נישת שינה)",
-   "type": "equirectangular",
-   "panorama": "panos/087.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -544,12 +708,23 @@
      "targetYaw": -14,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/087",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/087.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "088": {
    "title": "שירותים ומקלחת משותפים",
-   "type": "equirectangular",
-   "panorama": "panos/088.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -562,12 +737,23 @@
      "targetYaw": -2,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/088",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/088.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "085": {
    "title": "חדר 6",
-   "type": "equirectangular",
-   "panorama": "panos/085.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -590,12 +776,23 @@
      "targetYaw": -100,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/085",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/085.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "089": {
    "title": "חדר 5",
-   "type": "equirectangular",
-   "panorama": "panos/089.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -608,12 +805,23 @@
      "targetYaw": 52,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/089",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/089.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "090": {
    "title": "חדר 3",
-   "type": "equirectangular",
-   "panorama": "panos/090.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -634,12 +842,23 @@
      "sceneId": "084",
      "cssClass": "win-hs"
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/090",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/090.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "091": {
    "title": "חדר 4",
-   "type": "equirectangular",
-   "panorama": "panos/091.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -652,12 +871,23 @@
      "targetYaw": -17,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/091",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/091.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "084": {
    "title": "מרפסת אנגלית",
-   "type": "equirectangular",
-   "panorama": "panos/084.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -670,12 +900,23 @@
      "targetYaw": 20,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/084",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/084.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   },
   "086": {
    "title": "קצה המסדרון",
-   "type": "equirectangular",
-   "panorama": "panos/086.jpg",
+   "type": "multires",
    "hfov": 100,
    "hotSpots": [
     {
@@ -698,7 +939,19 @@
      "targetYaw": -169,
      "targetPitch": -5
     }
-   ]
+   ],
+   "multiRes": {
+    "basePath": "tiles/086",
+    "path": "/%l/%s%y_%x",
+    "fallbackPath": "/fallback/%s",
+    "extension": "jpg",
+    "tileResolution": 652,
+    "maxLevel": 3,
+    "cubeResolution": 2608
+   },
+   "preview": "preview/086.jpg",
+   "minHfov": 50,
+   "maxHfov": 120
   }
  }
 }
