@@ -113,54 +113,58 @@
      "targetPitch": -5
     },
     {
-     "pitch": -13.8,
-     "yaw": -150.0,
+     "pitch": -12.8,
+     "yaw": -150.7,
      "type": "info",
-     "text": "🍴 סכו״ם",
+     "text": "סכו״ם",
      "cssClass": "info-hs",
      "infoId": "cutlery",
-     "image": "drawers/cutlery.jpg",
-     "labelSide": "above"
+     "image": "drawers/cutlery.jpg"
     },
     {
-     "pitch": -18.2,
-     "yaw": -143.5,
+     "pitch": -17.9,
+     "yaw": -150.7,
      "type": "info",
-     "text": "🍳 מחבתות",
+     "text": "מחבתות",
      "cssClass": "info-hs",
      "infoId": "pans",
-     "image": "drawers/pans.jpg",
-     "labelSide": "right"
+     "image": "drawers/pans.jpg"
     },
     {
-     "pitch": -23.3,
-     "yaw": -137.0,
+     "pitch": -24.0,
+     "yaw": -150.7,
      "type": "info",
-     "text": "🍲 סירים",
+     "text": "סירים",
      "cssClass": "info-hs",
      "infoId": "pots",
-     "image": "drawers/pots.jpg",
-     "labelSide": "below"
+     "image": "drawers/pots.jpg"
     },
     {
-     "pitch": -23.3,
-     "yaw": -154.0,
+     "pitch": -19.9,
+     "yaw": -158.2,
      "type": "info",
-     "text": "🛍️ שקיות וניקיון",
+     "text": "שקיות וניקיון",
      "cssClass": "info-hs",
      "infoId": "bags",
-     "image": "drawers/bags.jpg",
-     "labelSide": "above"
+     "image": "drawers/bags.jpg"
     },
     {
-     "pitch": -19.0,
-     "yaw": -168.5,
+     "pitch": -15.7,
+     "yaw": -167.1,
      "type": "info",
-     "text": "🧴 מתחת לכיור",
+     "text": "מתחת לכיור",
      "cssClass": "info-hs",
      "infoId": "undersink",
-     "image": "drawers/under_sink.jpg",
-     "labelSide": "below"
+     "image": "drawers/under_sink.jpg"
+    },
+    {
+     "pitch": -25.9,
+     "yaw": -124.8,
+     "type": "info",
+     "text": "כוסות",
+     "cssClass": "info-hs",
+     "infoId": "glasses",
+     "image": "drawers/glasses.jpg"
     }
    ],
    "multiRes": {
