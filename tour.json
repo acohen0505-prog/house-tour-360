@@ -111,6 +111,56 @@
      "cssClass": "floor-hs door-hs",
      "targetYaw": 39,
      "targetPitch": -5
+    },
+    {
+     "pitch": -13.8,
+     "yaw": -150.0,
+     "type": "info",
+     "text": "🍴 סכו״ם",
+     "cssClass": "info-hs",
+     "infoId": "cutlery",
+     "image": "drawers/cutlery.jpg",
+     "labelSide": "above"
+    },
+    {
+     "pitch": -18.2,
+     "yaw": -143.5,
+     "type": "info",
+     "text": "🍳 מחבתות",
+     "cssClass": "info-hs",
+     "infoId": "pans",
+     "image": "drawers/pans.jpg",
+     "labelSide": "right"
+    },
+    {
+     "pitch": -23.3,
+     "yaw": -137.0,
+     "type": "info",
+     "text": "🍲 סירים",
+     "cssClass": "info-hs",
+     "infoId": "pots",
+     "image": "drawers/pots.jpg",
+     "labelSide": "below"
+    },
+    {
+     "pitch": -23.3,
+     "yaw": -154.0,
+     "type": "info",
+     "text": "🛍️ שקיות וניקיון",
+     "cssClass": "info-hs",
+     "infoId": "bags",
+     "image": "drawers/bags.jpg",
+     "labelSide": "above"
+    },
+    {
+     "pitch": -19.0,
+     "yaw": -168.5,
+     "type": "info",
+     "text": "🧴 מתחת לכיור",
+     "cssClass": "info-hs",
+     "infoId": "undersink",
+     "image": "drawers/under_sink.jpg",
+     "labelSide": "below"
     }
    ],
    "multiRes": {
